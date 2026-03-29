@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+ultralytics
+easyocr
+python-multipart
+opencv-python-headless
+numpy
+pandas
+opencv-python
+openai
